@@ -35,7 +35,8 @@ sql/schema.sql
 5. Open http://localhost:8080/pdms/
 
 ## Screenshots
-Add screenshots of the product list and the add/edit form here.
+![Product list](screenshots/list.png)
+![Add product form](screenshots/form.png)
 
 ## Moving to Spring Boot later
 | This project | Spring Boot |
